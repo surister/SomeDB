@@ -1,0 +1,10 @@
+[package]
+name = "somedb"
+version = "0.0.1"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+datafusion = "55.0.0"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+vortex = { version = "0.85.0", features = ["tokio"] }
